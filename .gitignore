@@ -1,0 +1,9 @@
+# Ignore MySQL data folder
+mysql_data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment files
+.env
